@@ -57,4 +57,6 @@ minecraft:oak_planks 128
 
 ## 📄 许可
 
-MIT
+本项目的原创代码采用 [MIT License](LICENSE)。
+
+Minecraft 图标、纹理及截图中包含的游戏素材不在本项目 MIT 授权范围内。图标来源见上方说明；复用第三方素材时请遵循其各自的许可与署名要求。
